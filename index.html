@@ -1,0 +1,132 @@
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>اكتشف نوعك الإبداعي</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@700&display=swap" rel="stylesheet">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600&display=swap');
+
+body {
+  font-family: 'Cairo', sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(to left, rgba(240,248,255,0.8), rgba(173,216,230,0.8));
+}
+
+/* الهيدر */
+header {
+  max-width: 800px;   /* نفس حجم الفورم */
+  margin: 0 auto 30px auto;
+}
+
+header img {
+  width: 100%;   /* ياخذ عرض المربع */
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* الفورم */
+form {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: right;
+  backdrop-filter: blur(5px);
+  background: rgba(255,255,255,0.25);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.question {
+  background: rgba(255,255,255,0.8);
+  padding: 15px 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.question p {
+  font-size: 18px;
+  margin-bottom: 12px;
+  font-weight: bold;
+  color: #333;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f9fafb;
+  border: 1px solid #ddd;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+label:hover {
+  background: #eef2ff;
+  border-color: #0d6efd;
+}
+
+input[type="radio"] {
+  accent-color: #0d6efd;
+  transform: scale(1.2);
+}
+
+button {
+  background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #0b5ed7, #094bb3);
+}
+</style>
+</head>
+<body>
+
+<!-- الهيدر بالصورة -->
+<header>
+  <img src="https://i.imgur.com/51q3Y3X.jpeg" alt="هيدر">
+</header>
+
+<!-- الأسئلة -->
+<form>
+  <div class="question">
+    <p>1. لما تبدأ مشروع جديد، أول شيء يخطر على بالك:</p>
+    <label><input type="radio" name="q1"> 📝 كيف أوزع المهام وأرتب العمل</label>
+    <label><input type="radio" name="q1"> 🎨 كيف يكون شكل وتصميم العمل</label>
+    <label><input type="radio" name="q1"> 🎤 كيف نوصل الفكرة أمام الجمهور</label>
+    <label><input type="radio" name="q1"> 📚 كيف نرتب المحتوى والمصادر</label>
+    <label><input type="radio" name="q1"> ✍️ كيف نكتب القصة أو النص</label>
+    <label><input type="radio" name="q1"> 📸 كيف نصور ونوثق العمل</label>
+  </div>
+
+  <div class="question">
+    <p>2. أكثر جزء تحب تركز فيه بأي فعالية أو مشروع:</p>
+    <label><input type="radio" name="q2"> 📋 وضع خطة واضحة للجميع</label>
+    <label><input type="radio" name="q2"> 🎨 اختيار الألوان والخطوط</label>
+    <label><input type="radio" name="q2"> 🎤 التفاعل مع الجمهور</label>
+    <label><input type="radio" name="q2"> 📚 تجهيز المعلومات والمحتوى</label>
+    <label><input type="radio" name="q2"> ✍️ صياغة العبارات المؤثرة</label>
+    <label><input type="radio" name="q2"> 📸 التقاط الصور أو الفيديو</label>
+  </div>
+
+  <button type="submit">إرسال</button>
+</form>
+
+</body>
+</html>
